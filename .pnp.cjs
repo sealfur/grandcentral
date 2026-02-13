@@ -87,7 +87,7 @@ const RAW_RUNTIME_STATE =
           ["kleur", "npm:4.1.5"],\
           ["liquidjs", "npm:10.20.2"],\
           ["luxon", "npm:3.5.0"],\
-          ["markdown-it", "npm:14.1.0"],\
+          ["markdown-it", "npm:14.1.1"],\
           ["micromatch", "npm:4.0.8"],\
           ["minimist", "npm:1.2.8"],\
           ["moo", "npm:0.5.2"],\
@@ -1480,10 +1480,10 @@ const RAW_RUNTIME_STATE =
       }]\
     ]],\
     ["markdown-it", [\
-      ["npm:14.1.0", {\
-        "packageLocation": "../../.yarn/berry/cache/markdown-it-npm-14.1.0-e337d75bfe-10c0.zip/node_modules/markdown-it/",\
+      ["npm:14.1.1", {\
+        "packageLocation": "../../.yarn/berry/cache/markdown-it-npm-14.1.1-45c173274d-10c0.zip/node_modules/markdown-it/",\
         "packageDependencies": [\
-          ["markdown-it", "npm:14.1.0"],\
+          ["markdown-it", "npm:14.1.1"],\
           ["argparse", "npm:2.0.1"],\
           ["entities", "npm:4.5.0"],\
           ["linkify-it", "npm:5.0.0"],\
